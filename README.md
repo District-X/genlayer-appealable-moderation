@@ -29,4 +29,4 @@ Lint: `genvm-lint check contracts/appealable_moderation.py` — passed,
 12 methods (4 view, 8 write).
 
 Author: Malaka (District-X), Dec 2026. Network: GenLayer Studio (61999).
-Status: LOCAL BUILD ONLY — not published, not deployed, not submitted.
+Deployment (Studio 61999): contract 0xC4E4d21392A0f365b1a0E91826f5e5C88FEB3395, tx 0x541434e7ed133f8b27d6552f40d7adc9b45a32dccfd5e009cc29f21bc044c5ca, ACCEPTED 15 Dec 2026, deployed by author wallet via CLI --wallet browser; deployed code verified byte-identical to this repo.
